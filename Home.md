@@ -13,7 +13,7 @@
 
 </div>
 
-### **The Ultimate Console-Like Experience for Playnite**
+**The Ultimate Console-Like Experience for Playnite**
 
 </h1>
 
@@ -23,15 +23,15 @@
 
 With 25+ customizable interfaces and 25+ animated login screens, Aniki Remake offers an unmatched level of personalization for a Fullscreen Playnite theme
 
-### **A True Console Interface for PC**
+**A True Console Interface for PC**
 
 Designed especially for controller users, this theme transforms your Playnite into an experience similar to modern consoles. Each interface (not "theme" to avoid confusion with Playnite themes) allows you to completely change the look, just like customizable themes on the PS4.
 
-### **Advanced and Unique Customization**
+**Advanced and Unique Customization**
 
 Customize everything, choose cover shapes, enable/disable platform banners, show/hide trailers, browse trophies, view screenshots & videos, check Steam DLCs, and much more !
 
-### **Support me on Ko-fi**
+**Support me on Ko-fi**
 <a href='https://ko-fi.com/W7W1Y9DRB' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
 </div>
