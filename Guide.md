@@ -173,7 +173,7 @@ The banners for the platforms are based on the source and the platform configure
 
 The linking is done using only the first source/platform listed. In other words, if a game has multiple platforms, only the first one in the list will be taken into account.
 
-As for the source and filter icons, the platform must match the name used by the .png. le dossier des bannieres ce trouve : **ThemeFolder/Icons/Banner**
+As for the source and filter icons, the platform must match the name used by the .png. the banner folder can be found here : **ThemeFolder/Icons/Banner**
 
 ---
 
