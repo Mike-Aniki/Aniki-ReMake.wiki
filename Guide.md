@@ -38,7 +38,7 @@
 
 <div align="center">
 
-# **Installing and Updating the Theme**
+# **🛠️ Installing and Updating the Theme**
 </div>
 
 ### **First-Time Installation**
