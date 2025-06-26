@@ -189,8 +189,10 @@ Here’s how to set it up:
 >- Go to the **Metadata** tab and select **PSN Store** for both the **Cover** and **Background Image** options.
 >- If you use multiple metadata sources, ensure PSN is at the top to prioritize it.
 
-<p align="Center">
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingMetadata.png?raw=true" alt="Sublime's custom image" width="40%" />	
+<p align="center">
+  <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingMetadata.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingMetadata.png?raw=true" alt="Setting Metadata" width="40%">
+  </a>
 </p>
 
 **Convert game covers to square format:**
@@ -198,8 +200,10 @@ Here’s how to set it up:
 >- Go to **Settings > Appearance > Grid View**.
 >- Set the **Target Aspect Ratio** to **1:1** for square covers.
 
-<p align="Center">
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SquareCover.png?raw=true" alt="Sublime's custom image" width="40%" />	
+<p align="center">
+  <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SquareCover.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SquareCover.png?raw=true" alt="Square Cover" width="40%">
+  </a>
 </p>
 
 
@@ -211,10 +215,15 @@ If you want to update all existing games with new metadata:
 >- In the window that appears, select **All Games From Database** and uncheck **Only Missing Metadata**.
 >- Click **Next**, and follow the prompts to download metadata from your chosen sources.
 
-<p align="Center">
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Allmetadata.png?raw=true" alt="Sublime's custom image" width="40%" />	
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/AllMetadata2.png?raw=true" alt="Sublime's custom image" width="40%" />
+
+<p align="center">
+  <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Allmetadata.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Allmetadata.png?raw=true" alt="Allmetadata" width="40%">
+<a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/AllMetadata2.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/AllMetadata2.png?raw=true" alt="Allmetadata2" width="40%">
+  </a>
 </p>
+
 
 ---
 
@@ -226,8 +235,10 @@ Logos are an important part of the theme design. To set them up correctly:
 >- Set the maximum width to **600** and the maximum height to **320**.
 >- Check option "Download logos of newly added games on library update".
 
-<p align="Center">
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingLogo.png?raw=true" alt="Sublime's custom image" width="40%" />
+<p align="center">
+  <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingLogo.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingLogo.png?raw=true" alt="Setting Logo" width="40%">
+  </a>
 </p>
 
 Note: To ensure that game logos work, you will need the ExtraMetadata Loader add-on.
@@ -237,8 +248,10 @@ Note: To ensure that game logos work, you will need the ExtraMetadata Loader add
 >- On Playnite desktop mode, select the games you want to download videos for via standard ways (Single right click, Ctrl+Click, Ctrl+A, Shift+Click), right click and select the menu item as shown in the image below.
 >- Follow the instructions and wait for the logo to download.
 
-<p align="Center">
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SearchLogo.png?raw=true" alt="Sublime's custom image" width="40%" />
+<p align="center">
+  <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SearchLogo.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SearchLogo.png?raw=true" alt="Search Logo" width="40%">
+  </a>
 </p>
 
 ---
@@ -249,18 +262,23 @@ Note: To ensure that game logos work, you will need the ExtraMetadata Loader add
 >- On Playnite Desktop Mode, go to the extension settings page. It is located in MainMenu -> Add-ons... -> Extensions settings -> Generic -> Extra Metadata Loader.
 >- Download the required files by clicking the buttons in the screenshot. The numbers indicate which button you have to click to download the file that contains the required file.
 >- Extract the files in any location and click the "Browse..." buttons of each of the required files and select the file it asks you.
-<p align="Center">
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-Lite/blob/main/Images/extrametadata.png?raw=true" alt="Sublime's custom image" width="40%" />
+
+<p align="center">
+  <a href="https://github.com/Mike-Aniki/Aniki-Lite/blob/main/Images/extrametadata.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-Lite/blob/main/Images/extrametadata.png?raw=true" alt="extrametadata" width="40%">
+  </a>
 </p>
 
 **How to download trailers :**
 
 >- On Playnite desktop mode, select the games you want to download videos, right click and select the menu item as shown in the image below.
 >- Follow the instructions and wait for the videos to download.
-<p align="Center">
-	<img align="top" src="https://github.com/Mike-Aniki/Aniki-Lite/blob/main/Images/DownloadVideo.png?raw=true" alt="Sublime's custom image" width="40%" />
-</p>
 
+<p align="center">
+  <a href="https://github.com/Mike-Aniki/Aniki-Lite/blob/main/Images/DownloadVideo.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-Lite/blob/main/Images/DownloadVideo.png?raw=true" alt="extrametadata" width="40%">
+  </a>
+</p>
 
 **Mute game trailers by default:**
 
@@ -278,7 +296,9 @@ To automatically mute trailers:
 Disable the “Pause music during video trailer” option in the plugin settings to avoid conflicts.
 
 <p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/PlayniteSoundMod.png?raw=true" alt="Playnite Sound Mod settings" width="40%" />
+  <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/PlayniteSoundMod.png?raw=true">
+    <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/PlayniteSoundMod.png?raw=true" alt="PlayniteSoundMod" width="40%">
+  </a>
 </p>
 
 <div align="center">
