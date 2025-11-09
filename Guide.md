@@ -58,24 +58,21 @@ If you're on a version older than **1.5.8**:
 To fully enjoy the theme, make sure you've installed the following add-ons(desktop mode)
 
 
-### How To download Add-on :
->- Open Playnite in desktop mode.
->- Click on the Playnite icon (controller-shaped) at the top left to access the settings.
->- Select Add-ons, then go to the Browse tab at the bottom.
->- Search for and install the following add-ons
+### **Required & Supported Add-ons**
+> - **[Theme Options](https://playnite.link/addons.html#ThemeOptions_904cbf3b-573f-48f8-9642-0a09d05c64ef)** *Provides additional customization options for the theme*  
+> - **[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52)** *Provides additional features and integrations for the theme*  
+> - **[ExtraMetadataLoader](https://playnite.link/addons.html#ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429)** *Displays game trailers, logos, backgrounds, and more*  
+> - **[ExtraMetadataLoader Fullscreen Helper](https://playnite.link/addons.html#Extra_Metadata_tools_2e0349ed-6da2-4095-9457-4c9fb544551e)** *Ensures full compatibility with ExtraMetadataLoader in fullscreen mode*
 
-### **Required Add-ons**
->- **Theme Options** *(Customizes the theme)*  
->- **ExtraMetadataLoader** *(Displays game trailers, logos, and more)*  
->- **ExtraMetadataLoader Fullscreen Helper** *(Ensures compatibility in fullscreen mode)*  
-
-### **Supported Add-ons**
->- **SuccessStory** *(In-game achievements display)*  
->- **PlayniteSound Mod** *(Custom game audio, trailer management)*  
->- **BackToGame** *(Quick return to games from the interface)*  
->- **BackgroundChanger** *(Randomized covers and wallpapers)*  
->- **CheckDLC** *(Shows game DLC information)*  
->- **Screenshot Visualizer** *(Displays in-game screenshots)*  
+### **Recommended & Supported Add-ons**
+> - **[SuccessStory](https://playnite.link/addons.html#playnite-successstory-plugin)** *Displays your game achievements*  
+> - **[SuccessStoryFullscreenHelper](https://playnite.link/addons.html#SuccessStoryFullscreenHelper)** *Works with SuccessStory to display global achievement statistics — instead of per-game only*  
+> - **[PlayniteSound Mod](https://playnite.link/addons.html#Playnite.Sounds.Mod.baf1744c-72f6-4bc1-92cc-474403b279fb)** *Custom game sounds and trailer playback management*  
+> - **[NowPlaying](https://playnite.link/addons.html#NowPlaying_db4e7ade-57fb-426c-8392-60e2347a0209)** *Quickly return to or exit games directly from the Playnite interface*  
+> - **[BackgroundChanger](https://playnite.link/addons.html#playnite-backgroundchanger-plugin)** *Randomizes covers and wallpapers*  
+> - **[CheckDLC](https://playnite.link/addons.html#playnite-checkdlc-plugin)** *Displays information about available DLCs for each game*  
+> - **[Screenshot Visualizer](https://playnite.link/addons.html#playnite-screenshotsvisualizer-plugin)** *Displays your screenshots and video captures*  
+> - **[CustomFadeAnim](https://playnite.link/addons.html#CustomFadeAnim_155b27bc-6c8c-47dc-ae41-e74568b2fe9f)** *Custom Fade In/Out animations for background image in Playnite*
 
 ### **Metadata Sources recommended**
 >- Use **IGN** or **Universal PSN Metadata** for square covers and character-themed wallpapers.
