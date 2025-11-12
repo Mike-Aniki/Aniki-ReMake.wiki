@@ -6,19 +6,20 @@
 # ANIKI REMAKE GUIDE
 
 
-<div align="center">
+ <a href="https://github.com/Mike-Aniki/Aniki-Remake/releases">
+      <img src="https://img.shields.io/github/downloads/Mike-Aniki/Aniki-Remake/total?style=for-the-badge&label=Total%20Downloads%20for%20All%20Releases&color=blue&cacheSeconds=3600" alt="All downloads">
+    </a>
+    <a href="https://github.com/Mike-Aniki/Aniki-Remake/releases/latest">
+      <img src="https://img.shields.io/github/downloads/Mike-Aniki/Aniki-Remake/latest/total?style=for-the-badge&label=Total%20Downloads%20for%20the%20Latest%20Release&color=blue&cacheSeconds=3600" alt="Latest release downloads">
+    </a>
 
-[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Mike-Aniki/Aniki-Remake/total?style=for-the-badge&label=Total%20Downloads%20for%20All%20Releases&color=blue)]() [![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/Mike-Aniki/Aniki-Remake/latest/total?style=for-the-badge&label=Total%20Downloads%20for%20the%20Latest%20Release&color=blue)]()
 
-</div>
-
-</div>
-
-<div align="center">
-
-**Support me on Ko-fi**
-
-<a href='https://ko-fi.com/W7W1Y9DRB' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+ <p><strong>Support me on Ko-fi</strong></p>
+  <p>
+    <a href="https://ko-fi.com/W7W1Y9DRB" target="_blank">
+      <img src="https://storage.ko-fi.com/cdn/kofi5.png?v=3" alt="Buy me a coffee" width="270">
+    </a>
+  </p>
 
 </div>
 
@@ -83,21 +84,39 @@ To fully enjoy the theme, make sure you've installed the following add-ons(deskt
 
 </div>
 
-### **Basic Layout Settings**
-To ensure correct display _(If you're having trouble seeing all your games, it might be due to the layout settings. To fix this, follow these steps)_
->- Go to **Settings/Layout**
->- Set the **number of columns** to **9 or 10**.
->- Set **spacing between elements** to a minimum of **30**.
+### **Layout Settings**
+
+If your layout settings are incorrect, the theme will **display a blocking message** asking you to adjust them.  
+Simply follow the on-screen instructions to set the correct parameters — once applied, the theme will load normally.
+
+### Required Layout Parameters
+>- Go to **Settings → Layout**  
+>- Adjust **Columns** and **Rows** according to the values shown on screen  
+>- Make sure the **spacing** is not set too low (recommended: **30 or more**)
 
 <p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingLayout.png?raw=true" alt="Layout settings" width="40%" />	
+	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/WrongSettings.png?raw=true" alt="WrongSettings" width="40%" />	
+</p>
+
+### Cover Aspect Ratio
+The theme only supports **Playnite’s built-in aspect ratio presets**:
+> Square — DVD — Steam Vertical — Steam Banner — etc.
+
+Custom or manually set ratios are **not supported** and may cause display issues.
+
+<p align="center">
+	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/RatioCover.png?raw=true" alt="RatioCover" width="40%" />	
 </p>
 
 ### **Activate background on main view**
-_If no background is showing on the main view, make sure you have enabled the "show background image on main screen" option_
+
+If no background is showing on the main view, make sure you have enabled the "show background image on main screen" option_
 >- Go to **Settings/Visual**
 >- Enabled option "show background image on main screen"
 
+<p align="center">
+	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/ShowBackground.png?raw=true" alt="ShowBackground" width="40%" />	
+</p>
 
 <div align="center">
 
