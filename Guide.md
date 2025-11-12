@@ -18,7 +18,7 @@
 
 ---
 
-### 📘 Table of Contents
+### Table of Contents
 - [Installation & Setup](#installation--setup)
 - [Add-ons Required by the Theme](#add-ons-required--by-the-theme)
 - [Configuration](#configuration)
