@@ -1,14 +1,16 @@
-
-
-
 <div align="center">
 
-# ANIKI REMAKE GUIDE
 
- <p><strong>Support me on Ko-fi</strong></p>
+<p align="center">
+	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Aniki.png?raw=true" alt="Aniki Logo" width="5%" />	
+</p>
+
+# **ANIKI REMAKE GUIDE**
+
+ <p><strong>Support my work with a coffee</strong></p>
   <p>
     <a href="https://ko-fi.com/W7W1Y9DRB" target="_blank">
-      <img src="https://storage.ko-fi.com/cdn/kofi5.png?v=3" alt="Buy me a coffee" width="270">
+      <img src="https://storage.ko-fi.com/cdn/kofi5.png?v=3" alt="Buy me a coffee" width="150">
     </a>
   </p>
 
@@ -16,21 +18,20 @@
 
 ---
 
+### 📘 Table of Contents
+- [Installation & Setup](#installation--setup)
+- [Add-ons Required by the Theme](#add-ons-required--by-the-theme)
+- [Configuration](#configuration)
+- [Media Setup (Logos, Trailers, Wallpapers)](#media-setup)
+- [Plugin Configurations](#plugin-configurations)
+- [Troubleshooting & FAQ](#troubleshooting--faq)
+- [Additional Resources](#additional-resources)
+- [Support](#support)
+
+
 <div align="center">
 
-### Table of Contents
-
-| [Installing the Theme](#installing-and-updating-the-theme)                                                        | [Add-Ons required and supported](#add-ons-required-and-supported-by-the-theme)                     | [Theme Configurations](#theme-configuration)  |
-|------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|------------------------------------------------------------------|
-| [Theme Customizations](#customizations) | [Add-ons Configuration](#add-ons-configuration)                         | [Additional Resources](#additional-resources)                                  |
-
-</div>
-
-
-
-<div align="center">
-
-# **🛠️ Installing and Updating the Theme**
+# **Installation & Setup**
 </div>
 
 ### **First-Time Installation**
@@ -43,14 +44,14 @@ If you're on a version older than **1.5.8**:
 1. Uninstall the current theme version.  
 2. Reinstall the last version of the theme to ensure proper updates.
 
-<div align="center">
 
-# **Add-ons required and supported by the theme**
-</div>
+
+## **Add-ons required  by the theme**
+
 To fully enjoy the theme, make sure you've installed the following add-ons(desktop mode)
 
 
-### **Required & Supported Add-ons**
+### **Required Add-ons**
 > - **[Theme Options](https://playnite.link/addons.html#ThemeOptions_904cbf3b-573f-48f8-9642-0a09d05c64ef)** *Provides additional customization options for the theme*  
 > - **[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52)** *Provides additional features and integrations for the theme*  
 > - **[ExtraMetadataLoader](https://playnite.link/addons.html#ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429)** *Displays game trailers, logos, backgrounds, and more*  
@@ -71,48 +72,11 @@ To fully enjoy the theme, make sure you've installed the following add-ons(deskt
 
 <div align="center">
 
-# **Theme Configuration**
+# **Configuration**
 
 </div>
 
-### **Required Layout Parameters**
-
-If your layout settings are incorrect, the theme will **display a blocking message** asking you to adjust them.  
-Simply follow the on-screen instructions to set the correct parameters — once applied, the theme will load normally. 
->- Adjust **Columns** and **Rows** according to the values shown on screen  
->- Make sure the **spacing** is not set too low (recommended: **30 or more**)
-
-<p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/WrongSettings.png?raw=true" alt="WrongSettings" width="40%" />	
-</p>
-
-### Cover Aspect Ratio
-The theme only supports **Playnite’s built-in aspect ratio presets** in desktop mode:
-> Square — DVD — Steam Vertical — Steam Banner — etc.
-
-Custom or manually set ratios are **not supported** and may cause display issues.
-
-<p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/RatioCover.png?raw=true" alt="RatioCover" width="40%" />	
-</p>
-
-### **Activate background on main view**
-
-If no background is showing on the main view, make sure you have enabled the "show background image on main screen" option_
->- Go to **Settings/Visual** in fullscreen mode
->- Enabled option "show background image on main screen"
-
-<p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/ShowBackground.png?raw=true" alt="ShowBackground" width="40%" />	
-</p>
-
-<div align="center">
-
-# **Customizations**
-
-</div>
-
-### **Changing Theme Colors, Avatars, Usernames and more**
+### **Theme Options**
 To change aspects like the theme color, avatar, and username, you'll need the Theme Options add-on. This allows for easy customization without manually editing theme files. Follow these steps to get started:
 >- Install the **Theme Options** add-on.  
 >- Navigate to Playnite settings > **Theme Options** to access customization settings.
@@ -122,7 +86,9 @@ To change aspects like the theme color, avatar, and username, you'll need the Th
 
 ---
 
-### **Filter Icons**:
+### **Filter Icons / Source Icons / Platform Banners**:
+
+**Filter Icons:**
 Icons allow you to visually differentiate between various filters like "My Games" or "Favorites." Here’s how you can change them :
 >- Go to the theme folder: **Icons/Filter**.
 >- Replace `.png` files with your custom icons.  
@@ -131,15 +97,20 @@ Icons allow you to visually differentiate between various filters like "My Games
 	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Filter.png?raw=true" alt="Filter icons" width="40%" />
 </p>
 
----
-
-### **Source Icons**:
+**Source Icons**:
 Source icons represent platforms like Steam or Epic Games. Here's how to update them:
 >- Navigate to **Icons/Source** in the theme folder.  
 >- Replace platform icons (e.g., `Steam.png`) with custom images.
 <p align="center">
 	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Sourcesetting.png?raw=true" alt="Source icons" width="40%" />
 </p>
+
+**Platform Banners**  
+The banners for the platforms are based on the source and the platform configured for a game. The display priority is as follows: first, it looks for a .png file for the source. If no .png is found, it will display the platform banner instead.
+
+The linking is done using only the first source/platform listed. In other words, if a game has multiple platforms, only the first one in the list will be taken into account.
+
+As for the source and filter icons, the platform must match the name used by the .png. the banner folder can be found here : **ThemeFolder/Icons/Banner**
 
 ---
 
@@ -171,17 +142,13 @@ You can replace or disable background music on login screen :
 >- I advise you to create your own status, then you can modify the status of a game from fullscreen.
 
 ---
+<div align="center">
 
-### **Platform Banners**  
-The banners for the platforms are based on the source and the platform configured for a game. The display priority is as follows: first, it looks for a .png file for the source. If no .png is found, it will display the platform banner instead.
+# Media Setup
 
-The linking is done using only the first source/platform listed. In other words, if a game has multiple platforms, only the first one in the list will be taken into account.
+</div>
 
-As for the source and filter icons, the platform must match the name used by the .png. the banner folder can be found here : **ThemeFolder/Icons/Banner**
-
----
-
-### **For wallpapers and covers:**
+### **Games Backgrounds and covers:**
 
 I recommend using square covers for games, combined with PlayStation Network (PSN) metadata. PlayStation screen backgrounds often place characters on the right, and this theme is designed around that layout.
 
@@ -231,7 +198,7 @@ If you want to update all existing games with new metadata:
 
 ---
 
-### **For logos:**
+### **Games Logos:**
 
 Logos are an important part of the theme design. To set them up correctly:
 
@@ -260,7 +227,7 @@ Note: To ensure that game logos work, you will need the ExtraMetadata Loader add
 
 ---
 
-### **For trailers:**
+### **Games trailers:**
 **Setup ExtraMetadata Loader**
 
 >- On Playnite Desktop Mode, go to the extension settings page. It is located in MainMenu -> Add-ons... -> Extensions settings -> Generic -> Extra Metadata Loader.
@@ -305,28 +272,10 @@ Disable the “Pause music during video trailer” option in the plugin settings
   </a>
 </p>
 
-## Video not working (Media Feature Pack missing)
-
-If your login screen or trailer videos do not play in Playnite, it’s usually because your Windows system does **not include the Media Foundation codecs** required by Playnite’s video player. This is common on **Windows “N” editions** or **Lite/custom builds** where Windows Media Player components were removed.
-
-**How to install the Media Feature Pack** 
-> 1. Open **Windows Settings** 
-> 2. Go to **System → Optional features** 
-> 3. Click **View features** (or *Add a feature*) 
-> 4. In the search box, type **Media Feature Pack** 
-> 5. Select it, click **Install**, then **Restart your PC** 
-
-Without restarting, Playnite will still not detect the new media components. 
-
-**Notes** : 
-- If you’re using a **Lite** Windows version, it may require reinstalling the **Media Foundation framework** manually. 
-- Once installed, video playback (login backgrounds, trailers, etc.) should work normally in Playnite. 
-
-[Media Feature Pack for Windows N versions (Microsoft Support)](https://support.microsoft.com/en-us/topic/media-feature-pack-for-windows-n-editions-1e4e5f2b-e3d6-0a55-2b66-c26c1c6b7f26)
 
 <div align="center">
 
-# **Add-ons configuration**
+# **Plugin Configurations**
 </div>
 
 ### **Playnite Sounds Mod:**
@@ -353,7 +302,7 @@ Instructions :
 	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/PlayniteSoundMod.png?raw=true" alt="Sublime's custom image" width="40%" />	
 </p>
 
-**How to Install FFMPEG NORMALIZE For PlayniteSoundsMod**
+### **How to Install FFMPEG NORMALIZE For PlayniteSoundsMod**
 
 _This automatically adjusts the sound level of the music to the same level for all song, to avoid one tune being too low and the next too high._
 
@@ -382,6 +331,120 @@ _This automatically adjusts the sound level of the music to the same level for a
 
 <div align="center">
 
+# **Troubleshooting & FAQ**
+
+</div>
+
+### Theme blocked on startup (ThemeOptions Required)
+
+If you launch Playnite in fullscreen and a full-screen message appears saying the theme can’t start, it means the **Theme Options** add-on is not installed.
+
+<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Themeoptionmissing.png?raw=true" alt="ThemeOptions Missing Message" width="40%" />	
+
+**How to fix**
+1. Switch Playnite to **Desktop Mode**  
+2. Go to **Add-ons → Browse → Generic**  
+3. Search for **Theme Options** and click **Install**
+4. Restart Playnite and relaunch the fullscreen mode
+
+> The theme cannot function without this plugin, as it provides configuration data for colors, layout, and display logic.
+
+---
+
+### **Error message when launching the theme**
+
+<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/WrongSettings.png?raw=true" alt="WrongSettings" width="40%" />	
+
+If your layout settings are incorrect, the theme will **display a blocking message** asking you to adjust them.  
+Simply follow the on-screen instructions to set the correct parameters — once applied, the theme will load normally. 
+>- Adjust **Columns** and **Rows** according to the values shown on screen  
+>- Make sure the **spacing** is not set too low (recommended: **30 or more**)
+
+### **If you still get the error message even with the correct settings**
+
+The theme only supports **Playnite’s built-in aspect ratio presets** in desktop mode:
+> Square — DVD — Steam Vertical — Steam Banner — etc.
+
+Custom or manually set ratios are **not supported** and may cause display issues.
+
+<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/RatioCover.png?raw=true" alt="RatioCover" width="40%" />	
+
+---
+
+### **No background is showing on the main view**
+
+If no background is showing on the main view, make sure you have enabled the "show background image on main screen" option_
+>- Go to **Settings/Visual** in fullscreen mode
+>- Enabled option "show background image on main screen"
+
+<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/ShowBackground.png?raw=true" alt="ShowBackground" width="40%" />	
+
+---
+
+### **Video not working (No background on login screen)**
+
+If your login screen or trailer videos do not play in Playnite, it’s usually because your Windows system does **not include the Media Foundation codecs** required by Playnite’s video player. This is common on **Windows “N” editions** or **Lite/custom builds** where Windows Media Player components were removed.
+
+**How to install the Media Feature Pack** 
+> 1. Open **Windows Settings** 
+> 2. Go to **System → Optional features** 
+> 3. Click **View features** (or *Add a feature*) 
+> 4. In the search box, type **Media Feature Pack** 
+> 5. Select it, click **Install**, then **Restart your PC** 
+
+Without restarting, Playnite will still not detect the new media components. 
+
+**Notes** : 
+- If you’re using a **Lite** Windows version, it may require reinstalling the **Media Foundation framework** manually. 
+- Once installed, video playback (login backgrounds, trailers, etc.) should work normally in Playnite. 
+
+[Media Feature Pack for Windows N versions (Microsoft Support)](https://support.microsoft.com/en-us/topic/media-feature-pack-for-windows-n-editions-1e4e5f2b-e3d6-0a55-2b66-c26c1c6b7f26)
+
+---
+
+### **Logos not showing up**
+
+If your game logos aren’t appearing, it usually means that the **ExtraMetadata Loader** plugin isn’t properly configured or the logo files are missing.
+
+1. In Desktop Mode, go to  
+   **Main Menu → Add-ons → Generic → Extra Metadata Loader → Logo Settings**
+2. Check the option  
+   **“Download logos of newly added games on library update”**
+3. Set the **maximum width** to `600` and the **maximum height** to `320`
+4. Logos should be saved in  
+   `...\Playnite\ExtraMetadata\games\<GameID>\Logo.png`
+
+New game logos will now be downloaded automatically.
+If a logo wasn’t downloaded automatically, right-click the game → ExtraMetadata → Logos to download it manually.
+
+<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Extrametadalogo.png?raw=true" alt="Extrametada Logo" width="40%" />	
+
+---
+
+### **Dynamic Colors not working**
+
+The **Dynamic Colors** feature uses each game’s `background.png` (or `cover.png` if no background is available) to extract the dominant color — while ignoring skin tones and overly bright areas.  
+If no `.png` file is present, the color will not update.
+
+**How it works**
+- The Aniki Helper plugin scans the game’s **ExtraMetadata** folder:  
+  `...\Playnite\ExtraMetadata\games\<GameID>\background.png`
+- If no `.png` or `.jpg` is found, the theme falls back to the default color.
+- Currently, only **.png** and **.jpg** are supported — other formats (like `.webp`) are ignored.
+
+**Known issue with Xbox Metadata**
+The **Xbox Store** metadata scraper sometimes downloads unknown or GUID-named files instead of `.png/.jpg`, preventing color detection.
+
+**How to fix**
+1. In **Desktop Mode**, edit a game → **Media tab** → click **Open folder**  
+2. Check that the background image is a `.png` or `.jpg`
+3. If it’s not, delete the incorrect file and re-download metadata from another source (e.g., **IGDB**, **Steam**, or **PlayStation Store**)
+
+> If your metadata files have strange names like `GUID.GUID` and no extension, they come from the Xbox Store scraper.  
+> These files prevent the Dynamic Color engine from detecting the image format.
+
+<div align="center">
+
 # **Additional Resources**
 
 </div>
@@ -396,11 +459,17 @@ _This automatically adjusts the sound level of the music to the same level for a
 - [**FAQ**](https://api.playnite.link/docs/manual/library/games/faq.html)
 
 ---
-
 <div align="center">
 
-### **Support me on Ko-fi** 
-<a href='https://ko-fi.com/W7W1Y9DRB' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+# **Support**
+
 </div>
+
+### [**Support me on Ko-fi**](https://ko-fi.com/W7W1Y9DRB)
+
+
+### [**Discord**](https://discord.gg/vgwVCxZf)
+
+
 
 ### [Back to top](#aniki-remake-guide)
