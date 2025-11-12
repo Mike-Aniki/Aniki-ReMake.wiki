@@ -84,13 +84,10 @@ To fully enjoy the theme, make sure you've installed the following add-ons(deskt
 
 </div>
 
-### **Layout Settings**
+### **Required Layout Parameters**
 
 If your layout settings are incorrect, the theme will **display a blocking message** asking you to adjust them.  
-Simply follow the on-screen instructions to set the correct parameters — once applied, the theme will load normally.
-
-### Required Layout Parameters
->- Go to **Settings → Layout**  
+Simply follow the on-screen instructions to set the correct parameters — once applied, the theme will load normally. 
 >- Adjust **Columns** and **Rows** according to the values shown on screen  
 >- Make sure the **spacing** is not set too low (recommended: **30 or more**)
 
@@ -99,7 +96,7 @@ Simply follow the on-screen instructions to set the correct parameters — once 
 </p>
 
 ### Cover Aspect Ratio
-The theme only supports **Playnite’s built-in aspect ratio presets**:
+The theme only supports **Playnite’s built-in aspect ratio presets** in desktop mode:
 > Square — DVD — Steam Vertical — Steam Banner — etc.
 
 Custom or manually set ratios are **not supported** and may cause display issues.
@@ -111,7 +108,7 @@ Custom or manually set ratios are **not supported** and may cause display issues
 ### **Activate background on main view**
 
 If no background is showing on the main view, make sure you have enabled the "show background image on main screen" option_
->- Go to **Settings/Visual**
+>- Go to **Settings/Visual** in fullscreen mode
 >- Enabled option "show background image on main screen"
 
 <p align="center">
