@@ -121,7 +121,7 @@ If no background is showing on the main view, make sure you have enabled the "sh
 
 </div>
 
-### **Changing Theme Colors, Avatars, and Usernames**
+### **Changing Theme Colors, Avatars, Usernames and more**
 To change aspects like the theme color, avatar, and username, you'll need the Theme Options add-on. This allows for easy customization without manually editing theme files. Follow these steps to get started:
 >- Install the **Theme Options** add-on.  
 >- Navigate to Playnite settings > **Theme Options** to access customization settings.
@@ -313,6 +313,25 @@ Disable the “Pause music during video trailer” option in the plugin settings
     <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/PlayniteSoundMod.png?raw=true" alt="PlayniteSoundMod" width="40%">
   </a>
 </p>
+
+## Video not working (Media Feature Pack missing)
+
+If your login screen or trailer videos do not play in Playnite, it’s usually because your Windows system does **not include the Media Foundation codecs** required by Playnite’s video player. This is common on **Windows “N” editions** or **Lite/custom builds** where Windows Media Player components were removed.
+
+**How to install the Media Feature Pack** 
+> 1. Open **Windows Settings** 
+> 2. Go to **System → Optional features** 
+> 3. Click **View features** (or *Add a feature*) 
+> 4. In the search box, type **Media Feature Pack** 
+> 5. Select it, click **Install**, then **Restart your PC** 
+
+Without restarting, Playnite will still not detect the new media components. 
+
+**Notes** : 
+- If you’re using a **Lite** Windows version, it may require reinstalling the **Media Foundation framework** manually. 
+- Once installed, video playback (login backgrounds, trailers, etc.) should work normally in Playnite. 
+
+[Media Feature Pack for Windows N versions (Microsoft Support)](https://support.microsoft.com/en-us/topic/media-feature-pack-for-windows-n-editions-1e4e5f2b-e3d6-0a55-2b66-c26c1c6b7f26)
 
 <div align="center">
 
