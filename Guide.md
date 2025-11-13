@@ -86,6 +86,18 @@ To change aspects like the theme color, avatar, and username, you'll need the Th
 
 ---
 
+### **How to Access the Theme Files**:
+If you need to edit or explore the files of Aniki ReMake, here is the correct way to access the installation folder.
+
+>- Open Playnite in Desktop Mode.
+>- Press F9, or go to Main Menu → Add-ons.
+>- Navigate to Installed → Fullscreen Theme → Aniki ReMake.
+>- On the right panel, click the “Installation Folder” button.
+
+This will open the directory where all theme files are stored.
+**Note**: Every time the theme is updated, modified files are overwritten.
+Make sure to keep a backup of any custom changes you make.
+
 ### **Filter Icons / Source Icons / Platform Banners**:
 
 **Filter Icons:**
