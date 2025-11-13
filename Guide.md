@@ -21,7 +21,7 @@
 ### Table of Contents
 - [Installation & Setup](#installation--setup)
 - [Add-ons Required by the Theme](#add-ons-required--by-the-theme)
-- [Customization](#customization)
+- [Theme Configuration](#theme-configuration)
 - [Media Setup (Logos, Trailers, Wallpapers)](#media-setup)
 - [Plugin Configurations](#plugin-configurations)
 - [Troubleshooting & FAQ](#troubleshooting--faq)
@@ -72,7 +72,7 @@ To fully enjoy the theme, make sure you've installed the following add-ons(deskt
 
 <div align="center">
 
-# **Customization**
+# **Theme Configuration**
 
 </div>
 
@@ -133,7 +133,7 @@ As for the source and filter icons, the platform must match the name used by the
 ---
 
 ### **Avatars**
-To changing Avatars for your own, you need to use images in ".PNG" format :
+To change avatars for your own, you need to use images in ".PNG" format :
 >- Open the theme folder: **Themes Option/3.Avatar Folder**.  
 >- Replace .png files with your own .png files (you'll need to rename your images with exactly the same name to match the avatar you want to replace).
 
@@ -147,14 +147,14 @@ You can replace or disable the navigation sounds for a more personalized experie
 ---
 
 ### **Login Screen Background Music**
-You can replace or disable background music on login screen :
+You can replace or disable background music on the login screen :
 >- Open the Theme folder, and navigate to **Audio**.  
 >- Rename your **.mp3** file **“AcceuilOST”** and replace the **AcceuilOST.mp3** file in the folder, or delete it to remove the music completely.
 
 ---
 
 ### **Game Status Customization**  
->- In desktop mode, click on playnite's icone in the top left-hand corner, then on library/Lybrary Manager (or with CTRL+W).  
+>- In desktop mode, click on playnite's icone in the top left-hand corner, then on Library/Library Manager (or with CTRL+W).  
 >- In the list that appears, choose "completion statuses".
 >- Here you can add or modify game statuses; if you don't want to display any statuses, simply delete all the statuses.
 >- I advise you to create your own status, then you can modify the status of a game from fullscreen.
