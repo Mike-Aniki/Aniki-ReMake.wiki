@@ -21,7 +21,7 @@
 ### Table of Contents
 - [Installation & Setup](#installation--setup)
 - [Add-ons Required by the Theme](#add-ons-required--by-the-theme)
-- [Configuration](#configuration)
+- [Customization](#customization)
 - [Media Setup (Logos, Trailers, Wallpapers)](#media-setup)
 - [Plugin Configurations](#plugin-configurations)
 - [Troubleshooting & FAQ](#troubleshooting--faq)
@@ -72,7 +72,7 @@ To fully enjoy the theme, make sure you've installed the following add-ons(deskt
 
 <div align="center">
 
-# **Configuration**
+# **Customization**
 
 </div>
 
