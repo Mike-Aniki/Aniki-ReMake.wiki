@@ -133,9 +133,32 @@ As for the source and filter icons, the platform must match the name used by the
 ---
 
 ### **Avatars**
-To change avatars for your own, you need to use images in ".PNG" format :
->- Open the theme folder: **Themes Option/3.Avatar Folder**.  
->- Replace .png files with your own .png files (you'll need to rename your images with exactly the same name to match the avatar you want to replace).
+The theme includes 38 default avatars, but you can freely use your own.
+
+1. **Using your own avatar (recommended)**
+This method keeps your avatar persistent across theme updates — you won’t lose it.
+
+To set a custom avatar:
+
+> Open Playnite in Desktop Mode
+> Click the Playnite icon (Main menu) → Extensions → Extra Metadata → Themes → Set profile picture (first option)
+> Select your .png file from your PC
+
+If a profile picture is set through Extra Metadata, the theme will always use that one.
+_This is the best method — nothing gets overwritten when you update the theme._
+
+2. Replacing the theme’s built-in avatars (optional)
+If you prefer replacing one of the 38 included avatars:
+
+> Navigate to **Themes Option/3.Avatar** in the theme folder.
+> Replace any .png file with your own (rename your file to match the avatar you want to overwrite).
+
+_You will need to redo this after every theme update, since Playnite overwrites theme files._
+
+**Priority rule**
+
+If an avatar is set via Extra Metadata → Set profile picture, that avatar is displayed.
+If not, the theme uses the avatar selected in Theme Options.
 
 ---
 
