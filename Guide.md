@@ -370,6 +370,131 @@ _This automatically adjusts the sound level of the music to the same level for a
 	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/ScreenshotsVisualizer.png?raw=true" alt="Sublime's custom image" width="40%" />	
 </p>
 
+---
+
+### **Aniki Helper:**
+
+Aniki Helper is the companion plugin designed specifically for the Aniki Remake.
+It adds all the advanced features the theme relies on: dynamic colors, Steam update detection, monthly tracking, real-time player counts, custom RSS news feeds, and more.
+
+_Configure Aniki Helper :_
+
+>- In Desktop mode:
+>- Main menu → Add-ons → Aniki Helper → Settings → scroll to the Aniki News section.
+
+### **Monthly Tracking**
+
+Aniki Helper takes a snapshot of your total playtime at the start of each month.
+This snapshot is used to compute:
+
+>- Monthly play time
+>- Games played this month
+>- Most played game
+
+<p align="center">
+<img alt="image" src="https://github.com/user-attachments/assets/1b0237c0-b3b3-4044-9a18-63e0403a550f" width="40%" />
+</p>
+
+_Start fresh for this month_
+
+>- If something looks wrong or you want to restart tracking:
+>- Click Start fresh for this month.
+>- This resets the snapshot and rebuilds the month’s stats on the next fullscreen launch.
+
+### **Dynamic Colors**
+
+The theme can generate interface colors automatically from your game backgrounds.
+This system is entirely managed by Aniki Helper, which stores color data in a local cache to speed up loading.
+
+<p align="center">
+<img alt="image" src="https://github.com/user-attachments/assets/b550e0ab-3e32-4937-b162-57162d127b1b" width="40%" />
+</p>
+
+**Dynamic color pre-caching**
+>- Pre-caching analyzes your game backgrounds in advance and saves their color palettes.
+>- This makes fullscreen navigation smoother because colors don’t need to be calculated on the fly.
+>- Enable this if you want faster transitions and instant color loading.
+>- Disable it on very low-end PCs if you notice small stutters during background analysis.
+
+**Reset color cache**
+
+>- If your colors look incorrect, outdated, or you replaced many game images, you can reset the cache.
+>- Resetting the cache forces the plugin to rebuild all color data from scratch.
+>- On the next fullscreen launch, colors will be recalculated automatically.
+
+### **Steam Features**
+
+Aniki Helper adds several optional Steam-related features used by the theme to show more information about your games.
+
+<p align="center">
+<img alt="image" src="https://github.com/user-attachments/assets/24bcbf70-6590-42bb-842c-a10bd7540b25" width="40%" />	
+</p>
+
+**Steam update scanning**
+
+>- The plugin can automatically check whether your Steam games have received a new update.
+>- Enables “New update available” notifications in the theme.
+>- If disabled, no Steam patch information is fetched at all.
+>- Use this if you want the theme to show recent updates for your Steam library.
+
+**Games update cache**
+
+>- Aniki Helper keeps a local cache of recent Steam update info for your installed games.
+>- This improves the accuracy of update notifications and avoids re-downloading data constantly.
+>- Scan library now lets you fill the cache instantly for your whole library.
+>- Otherwise, the cache builds gradually when you browse your games.
+
+_Use this if you want quicker and more accurate update detection._
+
+**Steam player count**
+
+>- The plugin can display real-time player numbers for your Steam games in the theme.
+>- May slightly increase loading time when switching between Steam games.
+>- Only affects Steam titles.
+>- Activate this if you want to see how many players are currently active in each game.
+
+
+
+### **Aniki News**
+
+Aniki News relies on the Aniki Helper plugin to fetch, cache, and display articles from an RSS source.
+
+<p align="center">
+<img alt="Capture d&#39;écran 2025-11-24 093237" src="https://github.com/user-attachments/assets/0fbb45bc-5389-479c-a918-f6597c3b75fa" width="40%" />	
+</p>
+
+**Enable RSS news scanning**
+
+>- This option must be enabled for Aniki News to show anything.
+>- If turned off, Aniki Helper stops all RSS scans and the news panel stays empty.
+>- Use this when you don’t want news or want to reduce network activity.
+
+**Feed Settings (default & custom feed)**
+
+>- If the field is empty, the plugin uses the default feed (IGN Global Gaming).
+>- You can replace it with any RSS URL (IGN, Steam, your own website, etc.).
+>- To set a custom feed:
+>- Paste your RSS URL in the field.
+>- Click Save.
+>- (Optional but recommended) Click Clear news cache to restart the analysis when starting full-screen mode.
+>- The next scan will load articles from your new source.
+>- If you don't see any changes when you return to the news feed, it means your link isn't compatible.
+
+_Example feeds are listed at the bottom of the section._
+
+**Clear news cache**
+
+This button removes all previously saved news from the plugin cache.
+On the next scan, the feed is downloaded again from scratch.
+
+Use it when:
+>- * You change the RSS URL.
+>- * You want a full refresh.
+>- * Or you want to clear all existing articles.
+>- * After clearing, simply reopen fullscreen and the panel will refill on the next scan.
+
+---
+
 <div align="center">
 
 # **Troubleshooting & FAQ**
@@ -383,10 +508,10 @@ If you launch Playnite in fullscreen and a full-screen message appears saying th
 <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Themeoptionmissing.png?raw=true" alt="ThemeOptions Missing Message" width="40%" />	
 
 **How to fix**
-1. Switch Playnite to **Desktop Mode**  
-2. Go to **Add-ons → Browse → Generic**  
-3. Search for **Theme Options** and click **Install**
-4. Restart Playnite and relaunch the fullscreen mode
+`1. Switch Playnite to **Desktop Mode**  `
+`2. Go to **Add-ons → Browse → Generic**  `
+`3. Search for **Theme Options** and click **Install**`
+`4. Restart Playnite and relaunch the fullscreen mode`
 
 > The theme cannot function without this plugin, as it provides configuration data for colors, layout, and display logic.
 
