@@ -208,7 +208,6 @@ _I recommend using PlayStation Network (PSN) backgrounds (via the "Universal PSN
 **To prioritize PSN assets, make sure PSN Store is placed at the top for:**
 >- Cover Image
 >- Background Image
->- So if you want PlayStation images, put “PSN Store” at the top of the list for “Cover Image” and “Background Image”.
 
 <p align="center">
   <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingMetadata.png?raw=true">
