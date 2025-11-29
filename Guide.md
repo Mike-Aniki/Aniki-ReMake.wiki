@@ -191,6 +191,15 @@ You can replace or disable background music on the login screen :
 
 ### **Games Backgrounds and covers:**
 
+Before you start — important note about backgrounds
+
+I strongly recommend enabling background image downloads.
+If you don’t, some features of the theme may display no background at all — especially for Now Playing and The Welcome Hub.
+
+<div align="center">
+<img width="677" height="489" alt="2f2a64f4-b396-45fb-b110-85a16fca800d" src="https://github.com/user-attachments/assets/d3717b07-66b5-4b20-9742-bdeeb1c912bc" />
+</div>
+
 **Configure the metadata so it downloads automatically when adding a new game to your library:**
 
 >- In Desktop Mode:
