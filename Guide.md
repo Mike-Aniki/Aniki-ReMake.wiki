@@ -191,15 +191,26 @@ You can replace or disable background music on the login screen :
 
 ### **Games Backgrounds and covers:**
 
-I recommend using square covers for games, combined with PlayStation Network (PSN) metadata. PlayStation screen backgrounds often place characters on the right, and this theme is designed around that layout.
+I recommend using PlayStation Network (PSN) backgrounds (via the "Universal PSN Metadata" plugin). PlayStation screen backgrounds often place characters on the right side, and this theme is designed around that layout.
 
-Here’s how to set it up:
+For covers, if you use the square format, I recommend using either IGN or PSN.
 
-**In Desktop Mode:**
+**Configure the metadata so it downloads automatically when adding a new game to your library:**
 
->- Open **Settings** from the Playnite icon at the top left.
->- Go to the **Metadata** tab and select **PSN Store** for both the **Cover** and **Background Image** options.
->- If you use multiple metadata sources, ensure PSN is at the top to prioritize it.
+>- In Desktop Mode:
+>- Open Settings from the main menu (Playnite icon in the top-left).
+>- Go to the Metadata tab.
+>- In this section, every metadata field (Name, Genre, Description, Cover Image, Background Image, etc.) has its own list of sources.
+>- The source at the top of each list is the one Playnite will try first. If it can’t find anything, it moves to the next one.
+
+Each list is ordered by priority:
+- Playnite will try the first source in the list.
+- If nothing is found, it will try the second one, then the third, and so on.
+
+To prioritize PSN assets, make sure PSN Store is placed at the top for:
+>- Cover Image
+>- Background Image
+>- So if you want PlayStation images, put “PSN Store” at the top of the list for “Cover Image” and “Background Image”.
 
 <p align="center">
   <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SettingMetadata.png?raw=true">
