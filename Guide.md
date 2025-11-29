@@ -191,10 +191,6 @@ You can replace or disable background music on the login screen :
 
 ### **Games Backgrounds and covers:**
 
-I recommend using PlayStation Network (PSN) backgrounds (via the "Universal PSN Metadata" plugin). PlayStation screen backgrounds often place characters on the right side, and this theme is designed around that layout.
-
-For covers, if you use the square format, I recommend using either IGN or PSN.
-
 **Configure the metadata so it downloads automatically when adding a new game to your library:**
 
 >- In Desktop Mode:
@@ -207,7 +203,9 @@ Each list is ordered by priority:
 - Playnite will try the first source in the list.
 - If nothing is found, it will try the second one, then the third, and so on.
 
-To prioritize PSN assets, make sure PSN Store is placed at the top for:
+_I recommend using PlayStation Network (PSN) backgrounds (via the "Universal PSN Metadata" plugin). PlayStation screen backgrounds often place characters on the right side, and this theme is designed around that layout. For covers, if you use the square format, I recommend using either IGN or PSN._
+
+**To prioritize PSN assets, make sure PSN Store is placed at the top for:**
 >- Cover Image
 >- Background Image
 >- So if you want PlayStation images, put “PSN Store” at the top of the list for “Cover Image” and “Background Image”.
