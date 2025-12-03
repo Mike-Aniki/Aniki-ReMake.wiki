@@ -360,6 +360,26 @@ Instructions :
 	<img align="top" src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/PlayniteSoundMod.png?raw=true" alt="Sublime's custom image" width="40%" />	
 </p>
 
+### **Recommended Sound Pack for Aniki Remake**
+
+Playnite Sound Mod comes with default sounds, but they don’t match the style of Aniki Remake at all.
+To get the intended experience, you must replace the default sounds with the custom sound pack included in the theme.
+
+_How to install the custom sound pack_
+
+>- Open Playnite in **Desktop Mode**.  
+>- Press **F9**, or go to **Main Menu → Add-ons**.  
+>- Navigate to **Installed → Fullscreen Theme → Aniki ReMake**.  
+>- In the right panel, click **Installation Folder**.  
+>- Open the folder **Themes Option / 1.Sound for PlayniteSound**  
+>- Open the ZIP file **SoundForPlayniteSound.zip**  
+>- Go back to Playnite (Desktop Mode).  
+>- Go to: **Main Menu → Extensions → Playnite Sounds → Open Sounds Folder**, this opens the folder where Playnite Sound Mod stores all audio files.
+>- **Extract all files from the ZIP**, then **copy–paste them into the Playnite Sounds folder**.  
+>- When Windows asks, choose **Replace all files**.
+
+Your Playnite Sound Mod is now using the **official Aniki ReMake sound pack**, giving you the intended audio experience.
+
 ### **How to Install FFMPEG NORMALIZE For PlayniteSoundsMod**
 
 _This automatically adjusts the sound level of the music to the same level for all song, to avoid one tune being too low and the next too high._
