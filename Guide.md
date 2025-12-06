@@ -671,7 +671,7 @@ The **Xbox Store** metadata scraper sometimes downloads unknown or GUID-named fi
 ### [**Support me on Ko-fi**](https://ko-fi.com/W7W1Y9DRB)
 
 
-### [**Discord**](https://discord.gg/vgwVCxZf)
+### [**Playnite Discord**](https://discord.gg/vgwVCxZf) 
 
 
 
