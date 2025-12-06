@@ -79,7 +79,7 @@ To fully enjoy the theme, make sure you've installed the following add-ons(deskt
 ### **Theme Options**
 To change aspects like the theme color, avatar, and username, you'll need the Theme Options add-on. This allows for easy customization without manually editing theme files. Follow these steps to get started:
 >- Install the **Theme Options** add-on.  
->- Navigate to Playnite settings > **Theme Options** to access customization settings.
+>- In Fullscreen mode, Navigate to Main menu > settings > **Theme Options** to access customization settings.
 <p align="center">
 	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/ThemeOption01.png?raw=true" alt="Theme Options settings" width="40%" />
 </p>
