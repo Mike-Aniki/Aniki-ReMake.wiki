@@ -557,7 +557,7 @@ If you launch Playnite in fullscreen and a full-screen message appears saying th
 >- Search for **Theme Options** and click **Install**
 >- Restart Playnite and relaunch the fullscreen mode
 
-> The theme cannot function without this plugin, as it provides configuration data for colors, layout, and display logic.
+_The theme cannot function without this plugin, as it provides configuration data for colors, layout, and display logic._
 
 ---
 
