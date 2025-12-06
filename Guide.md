@@ -171,6 +171,8 @@ You can replace or disable the navigation sounds for a more personalized experie
 >- Open the folder: **Audio**.  
 >- Replace existing audio files by renaming your files to match, or delete them to remove the sounds entirely.
 
+For the full Aniki experience sound, make sure to install [the recommended sound pack for the Playnite Sound mod](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#recommended-sound-pack-for-aniki-remake).
+
 ---
 
 ### **Login Screen Background Music**
