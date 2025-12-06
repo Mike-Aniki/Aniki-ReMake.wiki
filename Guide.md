@@ -108,7 +108,8 @@ Make sure to keep a backup of any custom changes you make.
 
 **Filter Icons:**
 Icons allow you to visually differentiate between various filters like "My Games" or "Favorites." Here’s how you can change them :
->- Go to the theme folder: **Icons/Filter**.
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
+>- Navigate to the folder : **Icons/Filter**.
 >- Replace `.png` files with your custom icons.  
 >- Match the file names to the filters (e.g., `My Games.png`).
 <p align="center">
@@ -117,7 +118,8 @@ Icons allow you to visually differentiate between various filters like "My Games
 
 **Source Icons**:
 Source icons represent platforms like Steam or Epic Games. Here's how to update them:
->- Navigate to **Icons/Source** in the theme folder.  
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
+>- Navigate to the folder : **Icons/Source**.  
 >- Replace platform icons (e.g., `Steam.png`) with custom images.
 <p align="center">
 	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Sourcesetting.png?raw=true" alt="Source icons" width="40%" />
@@ -150,7 +152,8 @@ _This is the best method — nothing gets overwritten when you update the theme.
 2. Replacing the theme’s built-in avatars (optional)
 If you prefer replacing one of the 38 included avatars:
 
-> Navigate to **Themes Option/3.Avatar** in the theme folder.
+> [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
+> Navigate to **Themes Option/3.Avatar**.
 > Replace any .png file with your own (rename your file to match the avatar you want to overwrite).
 
 _You will need to redo this after every theme update, since Playnite overwrites theme files._
@@ -164,14 +167,16 @@ If not, the theme uses the avatar selected in Theme Options.
 
 ### **Navigation Sounds**
 You can replace or disable the navigation sounds for a more personalized experience :
->- Open the theme folder: **Audio**.  
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
+>- Open the folder: **Audio**.  
 >- Replace existing audio files by renaming your files to match, or delete them to remove the sounds entirely.
 
 ---
 
 ### **Login Screen Background Music**
 You can replace or disable background music on the login screen :
->- Open the Theme folder, and navigate to **Audio**.  
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
+>- Navigate to **Audio**.  
 >- Rename your **.mp3** file **“AcceuilOST”** and replace the **AcceuilOST.mp3** file in the folder, or delete it to remove the music completely.
 
 ---
