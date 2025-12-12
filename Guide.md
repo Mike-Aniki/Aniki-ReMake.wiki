@@ -608,7 +608,7 @@ Without restarting, Playnite will still not detect the new media components.
 - If you’re using a **Lite** Windows version, it may require reinstalling the **Media Foundation framework** manually. 
 - Once installed, video playback (login backgrounds, trailers, etc.) should work normally in Playnite. 
 
-[Media Feature Pack for Windows N versions (Microsoft Support)](https://support.microsoft.com/en-us/topic/media-feature-pack-for-windows-n-editions-1e4e5f2b-e3d6-0a55-2b66-c26c1c6b7f26)
+[Media Feature Pack for Windows N versions (Microsoft Support)](https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a)
 
 ---
 
