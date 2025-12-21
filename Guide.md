@@ -565,6 +565,17 @@ If you experience lag or stuttering while using **ReMake**, please check the fol
   Disable **Smooth Scrolling** in **Settings/Layout**  
   This has a **minor performance impact**, but can help make navigation feel more responsive.
 
+- **Dedicated GPU (important on laptops / hybrid systems)**  
+  If your PC has a dedicated GPU, make sure Playnite is actually using it instead of the integrated CPU graphics.  
+  On some systems, Windows may run Playnite on the iGPU by default, which can severely impact performance.
+
+- **VRR (G-Sync / FreeSync) and UI stuttering**  
+  Variable Refresh Rate (VRR) can cause UI stuttering and input latency in Playnite, especially in fullscreen mode.  
+  If you use G-Sync, FreeSync, or any Adaptive-Sync technology, it is recommended to **disable VRR specifically for Playnite** in your GPU driver settings.
+
+  Follow the official Playnite troubleshooting guide here:  
+  https://api.playnite.link/docs/manual/gettingStarted/helpAndTroubleshooting/troubleshooting.html#graphical-and-ui-issues
+
 ---
 
 ### Theme blocked on startup (ThemeOptions Required)
