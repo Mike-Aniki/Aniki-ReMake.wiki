@@ -545,6 +545,28 @@ Use it when:
 
 </div>
 
+### Lag or stuttering in ReMake
+
+If you experience lag or stuttering while using **ReMake**, please check the following settings **in this order**:
+
+- **Blur Background (most important)**  
+  Set **Blur Background ** to **OFF (0)** in **Settings/Visual**  
+  Blur is extremely expensive in the current Playnite WPF framework, especially when combined with animations.
+
+- **Scaling Mode**  
+  Set **Balanced** (recommended) in **Settings/General**  
+  **Alternative** may help on lower-end hardware.
+
+- **Asynchronous Image Loading**  
+  Enable **Asynchronous image loading** in **Settings/General**  
+  This improves navigation smoothness by preventing images from blocking the UI thread.
+
+- **Smooth Scrolling**  
+  Disable **Smooth Scrolling** in **Settings/Layout**  
+  This has a **minor performance impact**, but can help make navigation feel more responsive.
+
+---
+
 ### Theme blocked on startup (ThemeOptions Required)
 
 If you launch Playnite in fullscreen and a full-screen message appears saying the theme can’t start, it means the **Theme Options** add-on is not installed.
