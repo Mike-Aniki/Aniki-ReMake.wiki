@@ -545,9 +545,9 @@ Use it when:
 
 </div>
 
-### Lag or stuttering in ReMake
+### Stuttering (Lag) in ReMake
 
-If you experience lag or stuttering while using **ReMake**, please check the following settings **in this order**:
+If you experience lag or stuttering while using **ReMake**, please check the following settings:
 
 - **Blur Background (most important)**  
   Set **Blur Background** to **OFF (0)** in **Settings/Visual**  
