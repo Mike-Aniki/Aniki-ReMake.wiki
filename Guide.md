@@ -550,7 +550,7 @@ Use it when:
 If you experience lag or stuttering while using **ReMake**, please check the following settings **in this order**:
 
 - **Blur Background (most important)**  
-  Set **Blur Background ** to **OFF (0)** in **Settings/Visual**  
+  Set **Blur Background** to **OFF (0)** in **Settings/Visual**  
   Blur is extremely expensive in the current Playnite WPF framework, especially when combined with animations.
 
 - **Scaling Mode**  
