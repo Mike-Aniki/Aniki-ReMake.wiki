@@ -552,26 +552,26 @@ If you experience lag or stuttering while using **ReMake**, please check the fol
 - **Extra Metadata Loader – Logo Effects (important)**  
   Extra Metadata Loader applies additional visual effects to game logos that can impact performance.
 
-  In **Extra Metadata Loader Settings > Logos**:
+  In Desktop mode go to **Extra Metadata Loader Settings > Logos**:
   - Disable **Enable shadow effect** (uses a blur-like effect)
   - Disable **Opacity animation** if enabled
 
   _These effects are applied when switching selections and can cause noticeable lag or input delay in fullscreen mode, especially on lower-end hardware and with high-resolution logos._
 
 - **Blur Background (important)**  
-  Set **Blur Background** to **OFF (0)** in **Settings/Visual**  
+  In Fulscreen mode, set **Blur Background** to **OFF (0)** in **Settings/Visual**  
   Blur is extremely expensive in the current Playnite WPF framework, especially when combined with animations.
 
 - **Scaling Mode**  
-  Set **Balanced** (recommended) in **Settings/General**  
+  In Fulscreen mode, set **Balanced** (recommended) in **Settings/General**  
   **Alternative** may help on lower-end hardware.
 
 - **Asynchronous Image Loading**  
-  Enable **Asynchronous image loading** in **Settings/General**  
+  In Fulscreen mode, enable **Asynchronous image loading** in **Settings/General**  
   This improves navigation smoothness by preventing images from blocking the UI thread.
 
 - **Smooth Scrolling**  
-  Disable **Smooth Scrolling** in **Settings/Layout**  
+  In Fulscreen mode, disable **Smooth Scrolling** in **Settings/Layout**  
   This has a **minor performance impact**, but can help make navigation feel more responsive.
 
 - **Dedicated GPU (important on laptops)**  
