@@ -549,6 +549,14 @@ Use it when:
 
 If you experience lag or stuttering while using **ReMake**, please check the following settings:
 
+- **Extra Metadata Downloader – Video Streaming (very important)**
+
+  Streaming video trailers via Extra Metadata Downloader can cause noticeable stuttering or brief freezes when navigating between games in Fullscreen mode. This happens because video streaming is triggered during game selection, which can temporarily block navigation in Playnite’s WPF framework — even if the theme does not actively display the video.
+
+  - **Disable Stream videos. Prefer downloaded trailers instead of streaming.**
+
+  _In multiple user tests, disabling video streaming immediately removed navigation lag_
+
 - **Extra Metadata Loader – Logo Effects (important)**  
   Extra Metadata Loader applies additional visual effects to game logos that can impact performance.
 
