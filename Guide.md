@@ -655,8 +655,8 @@ Playnite relies on **Windows Media Foundation**, which requires the **default Wi
 **Check that Windows Media Player is installed**
 > Go to:  
 > **Windows Settings → System → Optional features**  
-> Check if **Windows Media Player Legacy** (or a similar name) is listed.  
-> If it is missing, install it and **restart Windows**.
+> Check if **Windows Media Player Legacy** (or a similar name) is listed under *Installed features*.  
+> If it is missing, click **“View available features”** at the top of the page, search for **Windows Media Player Legacy**, install it, and **restart Windows**.
 
 **Windows N editions only**
 
