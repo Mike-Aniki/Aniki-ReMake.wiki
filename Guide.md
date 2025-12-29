@@ -643,20 +643,32 @@ If no background is showing on the main view, make sure you have enabled the "sh
 
 ### **Video not working (No background on login screen)**
 
-If your login screen or trailer videos do not play in Playnite, it’s usually because your Windows system does **not include the Media Foundation codecs** required by Playnite’s video player. This is common on **Windows “N” editions** or **Lite/custom builds** where Windows Media Player components were removed.
+If Playnite videos (login backgrounds, trailers, etc.) do not play, the issue is usually **not Playnite itself**, but missing or disabled Windows media components.
 
-**How to install the Media Feature Pack** 
-> 1. Open **Windows Settings** 
-> 2. Go to **System → Optional features** 
-> 3. Click **View features** (or *Add a feature*) 
-> 4. In the search box, type **Media Feature Pack** 
-> 5. Select it, click **Install**, then **Restart your PC** 
+This problem is common on:
+- **Windows N editions**
+- **Lite / custom Windows builds**
+- Windows systems where **Windows Media Player Legacy** was removed
 
-Without restarting, Playnite will still not detect the new media components. 
+Playnite relies on **Windows Media Foundation**, which requires the **default Windows media player** to be present.
 
-**Notes** : 
-- If you’re using a **Lite** Windows version, it may require reinstalling the **Media Foundation framework** manually. 
-- Once installed, video playback (login backgrounds, trailers, etc.) should work normally in Playnite. 
+**Check that Windows Media Player is installed**
+> Go to:  
+> **Windows Settings → System → Optional features**  
+> Check if **Windows Media Player Legacy** (or a similar name) is listed.  
+> If it is missing, install it and **restart Windows**.
+
+**Windows N editions only**
+
+If you are using **Windows 10/11 N**, you must also install the **Media Feature Pack**:
+
+> 1. Open **Windows Settings**  
+> 2. Go to **System → Optional features**  
+> 3. Click **View features**  
+> 4. Search for **Media Feature Pack**  
+> 5. Install it and **restart your PC**
+
+Without restarting, Playnite will not detect the new media components.
 
 [Media Feature Pack (Microsoft Support)](https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a)
 
