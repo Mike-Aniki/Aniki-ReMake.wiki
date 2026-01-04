@@ -337,6 +337,29 @@ Disable the “Pause music during video trailer” option in the plugin settings
   </a>
 </p>
 
+### **Steam Feature Icons**
+
+The feature icons displayed in this theme reflect the game’s **Features** field in Playnite, which matches the feature information shown on Steam game pages.  
+The table below explains what each icon represents.
+
+<div align="center">
+
+| Icon | Meaning | Icon | Meaning |
+|------|---------|------|---------|
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Achievements.png" width="28"/> | Steam achievements supported | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Cloud%20saves.png" width="28"/> | Steam Cloud saves supported |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Cartes%20%C3%A0%20%C3%A9changer%20Steam.png" width="28"/> | Steam Trading Cards | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Full%20Controller%20Support.png" width="28"/> | Full controller support |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Partial%20Controller%20Support.png" width="28"/> | Partial controller support | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/In-App%20Purchases.png" width="28"/> | In-game purchases |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/HDR%20Disponible.png" width="28"/> | HDR supported | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Leaderboards.png" width="28"/> | Online leaderboards |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Multiplayer.png" width="28"/> | Multiplayer | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Online%20Co-Op.png" width="28"/> | Co-op |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Single%20Player.png" width="28"/> | Single-player | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Stats.png" width="28"/> | Player statistics |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Valve%20Anti-Cheat%20Enabled.png" width="28"/> | Valve Anti-Cheat enabled | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Remote%20Play%20On%20Tablet.png" width="28"/> | Steam Remote Play on tablet |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Remote%20Play%20Together.png" width="28"/> | Steam Remote Play Together | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Partage%20Familial.png" width="28"/> | Steam Family Sharing |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/VR.png" width="28"/> | VR supported | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/VR%20Motion%20Controllers.png" width="28"/> | VR motion controllers supported |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/VR%20Seated.png" width="28"/> | VR seated play | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/VR%20Standing.png" width="28"/> | VR standing play |
+| <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Workshop.png" width="28"/> | Steam Workshop support | <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Source/Icons/Features/Commentary%20Available.png" width="28"/> | Developer commentary available |
+
+</div>
+
 
 <div align="center">
 
