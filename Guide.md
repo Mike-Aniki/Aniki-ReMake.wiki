@@ -112,6 +112,16 @@ Icons allow you to visually differentiate between various filters like "My Games
 >- Navigate to the folder : **Icons/Filter**.
 >- Replace `.png` files with your custom icons.  
 >- Match the file names to the filters (e.g., `My Games.png`).
+
+**How to make the icon appear in the theme:**
+
+The theme displays a filter icon only if it can match the filter name to an icon file.
+Your filter preset name must match the .png filename exactly.
+
+>- Example:
+>- Filter preset name in Playnite: My Games
+>- Icon file must be: My Games.png
+
 <p align="center">
 	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Filter.png?raw=true" alt="Filter icons" width="40%" />
 </p>
@@ -119,13 +129,14 @@ Icons allow you to visually differentiate between various filters like "My Games
 **Source Icons**:
 Source icons represent platforms like Steam or Epic Games. Here's how to update them:
 >- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
->- Navigate to the folder : **Icons/Source**.  
+>- Navigate to the folder : **Icons/Source**.
 >- Replace platform icons (e.g., `Steam.png`) with custom images.
+
 <p align="center">
 	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Sourcesetting.png?raw=true" alt="Source icons" width="40%" />
 </p>
 
-**Platform Banners**  
+**Platform Banners**
 The banners for the platforms are based on the source and the platform configured for a game. The display priority is as follows: first, it looks for a .png file for the source. If no .png is found, it will display the platform banner instead.
 
 The linking is done using only the first source/platform listed. In other words, if a game has multiple platforms, only the first one in the list will be taken into account.
