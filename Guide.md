@@ -104,44 +104,58 @@ Make sure to keep a backup of any custom changes you make.
 
 ---
 
-### **Filter Icons / Source Icons / Platform Banners**:
+### **Filter Icons / Source Icons / Platform Banners**
 
-**Filter Icons:**
-Icons allow you to visually differentiate between various filters like "My Games" or "Favorites." Here’s how you can change them :
->- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
->- Navigate to the folder : **Icons/Filter**.
->- Replace `.png` files with your custom icons.  
->- Match the file names to the filters (e.g., `My Games.png`).
+The theme uses a **strict filename matching system** to display icons and banners.
 
-**How to make the icon appear in the theme:**
+### **How icon matching works**
 
-The theme displays a filter icon only if it can match the filter name to an icon file.
-Your filter preset name must match the .png filename exactly.
+Icons and banners are displayed **only if the Playnite name matches the `.png` filename exactly**.
 
->- Example:
->- Filter preset name in Playnite: My Games
->- Icon file must be: My Games.png
+>- Case, spaces, and spelling must match
+>- No fallback, no approximation
 
+**Example (Filter Icon):**
+>- Filter preset name in Playnite: `My Games`
+>- Required icon file: `My Games.png`
+
+_If the names don’t match → **no icon appears**._
+
+### **Where to find icon names**
+
+Filter Icons:
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder).
+>- Folder: **Icons/Filter**.
+>- Each `.png` filename corresponds to a filter preset name
 <p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Filter.png?raw=true" alt="Filter icons" width="40%" />
+  <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Filter.png?raw=true" alt="Filter icons" width="40%" />
 </p>
 
-**Source Icons**:
-Source icons represent platforms like Steam or Epic Games. Here's how to update them:
->- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
->- Navigate to the folder : **Icons/Source**.
->- Replace platform icons (e.g., `Steam.png`) with custom images.
-
+Source Icons:
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder).
+>- Folder: **Icons/Source**.
+>- Filenames match Playnite source names (Steam, Epic Games, etc.)
 <p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Sourcesetting.png?raw=true" alt="Source icons" width="40%" />
+  <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Sourcesetting.png?raw=true" alt="Source icons" width="40%" />
 </p>
 
-**Platform Banners**
-The banners for the platforms are based on the source and the platform configured for a game. The display priority is as follows: first, it looks for a .png file for the source. If no .png is found, it will display the platform banner instead.
+Platform Banners:
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder).
+>- Folder: **Icons/Banner**
 
-The linking is done using only the first source/platform listed. In other words, if a game has multiple platforms, only the first one in the list will be taken into account.
+Note : _The banners for the platforms are based on the source and the platform configured for a game. The display priority is as follows: first, it looks for a .png file for the source name. If no .png is found, it will display the platform instead. The linking is done using only the first source/platform listed. In other words, if a game has multiple platforms, only the first one in the list will be taken into account._
 
-As for the source and filter icons, the platform must match the name used by the .png. the banner folder can be found here : **ThemeFolder/Icons/Banner**
+### **How to replace or add your own icons**
+
+Once the name is correct, adding or replacing icons is straightforward.
+
+>- Create your icon as a `.png`
+>- Name the file **exactly** like the filter, source, or platform
+>- Place it in the corresponding folder:
+>-    - Filter → `Icons/Filter`
+>-    - Source → `Icons/Source`
+>-    - Banner → `Icons/Banner`
+>- Replace the existing file or add a new one
 
 ---
 
