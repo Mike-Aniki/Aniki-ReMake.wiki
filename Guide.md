@@ -73,7 +73,7 @@ These add-ons are optional but fully supported and integrated into the theme.
 > - **[NowPlaying](https://playnite.link/addons.html#NowPlaying_db4e7ade-57fb-426c-8392-60e2347a0209)** *Quickly return to or exit games directly from the Playnite interface*  
 > - **[BackgroundChanger](https://playnite.link/addons.html#playnite-backgroundchanger-plugin)** *Randomizes covers and wallpapers*  
 > - **[CheckDLC](https://playnite.link/addons.html#playnite-checkdlc-plugin)** *Displays information about available DLCs for each game* 
-> - **[CustomFadeAnim](https://playnite.link/addons.html#CustomFadeAnim_155b27bc-6c8c-47dc-ae41-e74568b2fe9f)** *Custom Fade In/Out animations for background image in Playnite*
+> - **[CustomFadeAnim](https://playnite.link/addons.html#CustomFadeAnim_155b27bc-6c8c-47dc-ae41-e74568b2fe9f)** *Makes background image transitions smoother and more pleasant.*
 > - **[Screenshot Visualizer](https://playnite.link/addons.html#playnite-screenshotsvisualizer-plugin)** *Displays your screenshots and video captures* 
 > - **[Screenshot Utilities](https://playnite.link/addons.html#ScreenshotUtilities_485d682f-73e9-4d54-b16f-b8dd49e88f90)** *Display screenshots from different stores for games*  
 
