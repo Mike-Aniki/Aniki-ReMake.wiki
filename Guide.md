@@ -740,6 +740,24 @@ If a logo wasn’t downloaded automatically, right-click the game → ExtraMetad
 <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Extrametadalogo.png?raw=true" alt="Extrametada Logo" width="40%" />	
 
 ---
+### **HowLongTobBeat informations are cut**
+
+When HowLongToBeat data is displayed with minutes (for example: 45h 48min), the text can exceed the available space in the theme and get cut.
+To avoid this, it’s recommended to display HowLongToBeat times using hours only.
+In practice, "46h" is clearer and fits better than "45h 48min".
+
+How to fix it:
+
+> - Open Playnite in Desktop mode
+> - Go to Add-ons / HowLongToBeat
+> - Open the Appearance tab
+> - Enable the option “Time format with only hour”
+
+Once enabled, the HowLongToBeat values will display correctly in the theme without being cut.
+
+<img alt="image" src="https://github.com/user-attachments/assets/5640afe4-ef14-4f0a-b5e9-17ad11bc1b55" width="40%"/>
+
+---
 
 ### **Dynamic Colors not working**
 
