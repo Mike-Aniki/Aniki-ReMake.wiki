@@ -330,8 +330,13 @@ Note: To ensure that game logos work, you will need the ExtraMetadata Loader add
 
 **How to download logos :**
 
->- On Playnite desktop mode, select the games you want to download videos for via standard ways (Single right click, Ctrl+Click, Ctrl+A, Shift+Click), right click and select the menu item as shown in the image below.
->- Follow the instructions and wait for the logo to download.
+To download logos for your games, you must use Playnite in Desktop mode.
+
+>- Select one or multiple games in your library.
+>- Right-click on the selection to open the context menu.
+>- Go to Extra Metadata → Logos.
+>- Choose one of the available options (Steam, SteamGridDB, Google, or a local file).
+>- Wait a few seconds while Playnite downloads and applies the logos.
 
 <p align="center">
   <a href="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/SearchLogo.png?raw=true">
