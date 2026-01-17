@@ -46,29 +46,47 @@ If you're on a version older than **1.5.8**:
 
 
 
-## **Add-ons required  by the theme**
+## **Add-ons required**
 
 To fully enjoy the theme, make sure you've installed the following add-ons(desktop mode)
 
 
 ### **Required Add-ons**
+
+These add-ons are required for this theme.
+
 > - **[Theme Options](https://playnite.link/addons.html#ThemeOptions_904cbf3b-573f-48f8-9642-0a09d05c64ef)** *Provides additional customization options for the theme*  
 > - **[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52)** *Provides additional features and integrations for the theme*  
 > - **[ExtraMetadataLoader](https://playnite.link/addons.html#ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429)** *Displays game trailers, logos, backgrounds, and more*  
 > - **[ExtraMetadataLoader Fullscreen Helper](https://playnite.link/addons.html#Extra_Metadata_tools_2e0349ed-6da2-4095-9457-4c9fb544551e)** *Ensures full compatibility with ExtraMetadataLoader in fullscreen mode*
 
-### **Recommended & Supported Add-ons**
+### **Optional Add-ons**
+
+These add-ons are optional but fully supported and integrated into the theme.
+
 > - **[SuccessStory](https://playnite.link/addons.html#playnite-successstory-plugin)** *Displays your game achievements*  
 > - **[SuccessStoryFullscreenHelper](https://playnite.link/addons.html#SuccessStoryFullscreenHelper)** *Works with SuccessStory to display global achievement statistics — instead of per-game only*  
-> - **[PlayniteSound Mod](https://playnite.link/addons.html#Playnite.Sounds.Mod.baf1744c-72f6-4bc1-92cc-474403b279fb)** *Custom game sounds and trailer playback management*  
+> - **[Friends Achievement Feed](https://playnite.link/addons.html#FriendsAchievementFeed)** *Displays a feed of achievements from your friends in desktop mode*  
+> - **[Friends Achievement Feed – Fullscreen Companion](https://playnite.link/addons.html#FriendsAchievementFeedFullscreenCompanion_9fc60469-d8db-4dec-b5c8-65b4b5a88123)** *Display the Friends Achievement Feed plugin in full-screen mode.*  
+
+> - **[Steam Friends Fullscreen](https://playnite.link/addons.html#SteamFriendsFullscreen_d8d67c7e-a797-45d7-ae44-3d53ddecc8d1)** *Display your Steam friends presence directly inside Fullscreen mode*  
 > - **[NowPlaying](https://playnite.link/addons.html#NowPlaying_db4e7ade-57fb-426c-8392-60e2347a0209)** *Quickly return to or exit games directly from the Playnite interface*  
 > - **[BackgroundChanger](https://playnite.link/addons.html#playnite-backgroundchanger-plugin)** *Randomizes covers and wallpapers*  
-> - **[CheckDLC](https://playnite.link/addons.html#playnite-checkdlc-plugin)** *Displays information about available DLCs for each game*  
-> - **[Screenshot Visualizer](https://playnite.link/addons.html#playnite-screenshotsvisualizer-plugin)** *Displays your screenshots and video captures*  
+> - **[CheckDLC](https://playnite.link/addons.html#playnite-checkdlc-plugin)** *Displays information about available DLCs for each game* 
 > - **[CustomFadeAnim](https://playnite.link/addons.html#CustomFadeAnim_155b27bc-6c8c-47dc-ae41-e74568b2fe9f)** *Custom Fade In/Out animations for background image in Playnite*
+> - **[Screenshot Visualizer](https://playnite.link/addons.html#playnite-screenshotsvisualizer-plugin)** *Displays your screenshots and video captures* 
+> - **[Screenshot Utilities](https://playnite.link/addons.html#ScreenshotUtilities_485d682f-73e9-4d54-b16f-b8dd49e88f90)** *Display screenshots from different stores for games*  
 
-### **Metadata Sources recommended**
->- Use **IGN** or **Universal PSN Metadata** for square covers and character-themed wallpapers.
+> - **[UniPlaySong](https://playnite.link/addons.html#UniPlaySong.a1b2c3d4-e5f6-7890-abcd-ef1234567890)** *Provides a console-like music preview experience with full controller support, audio normalization, fade transitions, and per-game music management.* Recommended for background music.
+> - **[PlayniteSound Mod](https://playnite.link/addons.html#Playnite.Sounds.Mod.baf1744c-72f6-4bc1-92cc-474403b279fb)** *Plays audio files on events (game selected, launch, exit, etc.). While it also supports background music, UniPlaySong is recommended instead for that purpose.*
+
+
+
+### **Recommended Metadata Sources**
+
+For best visual results with this theme:
+
+>- Use **IGN** or **Universal PSN Metadata** for square covers and character-themed Background.
 
 <div align="center">
 
