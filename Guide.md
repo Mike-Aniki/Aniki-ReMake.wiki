@@ -755,7 +755,7 @@ How to fix it:
 
 Once enabled, the HowLongToBeat values will display correctly in the theme without being cut.
 
-<img alt="image" src="https://github.com/user-attachments/assets/5640afe4-ef14-4f0a-b5e9-17ad11bc1b55" width="40%"/>
+<img alt="image" src="https://github.com/user-attachments/assets/5640afe4-ef14-4f0a-b5e9-17ad11bc1b55" width="50%"/>
 
 ---
 
