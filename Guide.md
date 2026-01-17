@@ -740,7 +740,7 @@ If a logo wasn’t downloaded automatically, right-click the game → ExtraMetad
 <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Extrametadalogo.png?raw=true" alt="Extrametada Logo" width="40%" />	
 
 ---
-### **HowLongTobBeat informations are cut**
+### **HowLongToBeat informations are cut**
 
 When HowLongToBeat data is displayed with minutes (for example: 45h 48min), the text can exceed the available space in the theme and get cut.
 To avoid this, it’s recommended to display HowLongToBeat times using hours only.
