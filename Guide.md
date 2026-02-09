@@ -698,7 +698,7 @@ The theme only supports **Playnite’s built-in aspect ratio presets** in deskto
 
 Custom or manually set ratios are **not supported** and may cause display issues.
 
-<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/RatioCover.png?raw=true" alt="RatioCover" width="40%" />	
+<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/RatioCover.png?raw=true" alt="RatioCover" width="60%" />	
 
 ---
 
