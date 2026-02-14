@@ -65,7 +65,8 @@ These add-ons are required for this theme.
 These add-ons are optional but fully supported and integrated into the theme.
 
 > - **[SuccessStory](https://playnite.link/addons.html#playnite-successstory-plugin)** *Displays your game achievements*  
-> - **[SuccessStoryFullscreenHelper](https://playnite.link/addons.html#SuccessStoryFullscreenHelper)** *Works with SuccessStory to display global achievement statistics — instead of per-game only*  
+> - **[SuccessStoryFullscreenHelper](https://playnite.link/addons.html#SuccessStoryFullscreenHelper)** *Only Works with SuccessStory, display global achievement statistics — instead of per-game only (If you use PlayniteAchievements, you don't need this one.)*  
+> - **[PlayniteAchievements](https://github.com/justin-delano/PlayniteAchievements)** *Displays your game achievements (More recent than SuccessStory, I recommend this one.)*  
 > - **[Friends Achievement Feed](https://playnite.link/addons.html#FriendsAchievementFeed)** *Displays a feed of achievements from your friends in desktop mode*  
 > - **[Friends Achievement Feed – Fullscreen Companion](https://playnite.link/addons.html#FriendsAchievementFeedFullscreenCompanion_9fc60469-d8db-4dec-b5c8-65b4b5a88123)** *Display the Friends Achievement Feed plugin in full-screen mode.*  
 
