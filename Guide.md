@@ -46,10 +46,25 @@ If you're on a version older than **1.5.8**:
 
 
 
-## **Add-ons required**
+## **Add-ons**
 
-To fully enjoy the theme, make sure you've installed the following add-ons(desktop mode)
+This theme supports the following add-ons.  
+The add-ons listed in the **Required** section are mandatory for the theme to work properly.  
+The add-ons listed in the **Optional** section are fully supported by the theme, but they are not required to use it.
 
+### **How to install add-ons**
+
+To install an add-on, you must use **Desktop mode**.
+
+You can access the **Add-ons** menu in two ways:
+>- Open it from the **main menu**
+>- Or press **F9** directly
+
+Then:
+>- Go to **Browse**
+>- Choose the **Generic** category
+>- Search for the add-on
+>- Download and install it
 
 ### **Required Add-ons**
 
@@ -81,7 +96,7 @@ These add-ons are optional but fully supported and integrated into the theme.
 > - **[UniPlaySong](https://playnite.link/addons.html#UniPlaySong.a1b2c3d4-e5f6-7890-abcd-ef1234567890)** *Provides a console-like music preview experience with full controller support, audio normalization, fade transitions, and per-game music management.* Recommended for background music.
 > - **[PlayniteSound Mod](https://playnite.link/addons.html#Playnite.Sounds.Mod.baf1744c-72f6-4bc1-92cc-474403b279fb)** *Plays audio files on events (game selected, launch, exit, etc.). While it also supports background music, UniPlaySong is recommended instead for that purpose.*
 
-
+> - **[HowLongToBeat](https://playnite.link/addons.html#playnite-howlongtobeat-plugin)** *Displays game completion times from HowLongToBeat.*
 
 ### **Recommended Metadata Sources**
 
