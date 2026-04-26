@@ -20,8 +20,8 @@
 ---
 
 <div align="center">
-**Warning:**
-This guide has not yet been updated to fully match version 3.0.
+
+**Warning:** This guide has not yet been updated to fully match version 3.0.
 
 Some parts of the guide may no longer reflect the current way the theme works, but most of the information is still valid.
 
