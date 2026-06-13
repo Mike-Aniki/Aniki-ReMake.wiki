@@ -25,7 +25,7 @@
 
 Some parts of the guide may no longer reflect the current way the theme works, but most of the information is still valid.
 
-[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52) Version 1.3.1 is required to use the theme's new features.
+[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52) Version 1.4.1 is required to use the theme's new features.
 
 </div>
 
