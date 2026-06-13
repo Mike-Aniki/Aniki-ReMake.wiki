@@ -95,7 +95,7 @@ These add-ons are optional but fully supported and integrated into the theme.
 > - **[Friends Achievement Feed](https://playnite.link/addons.html#FriendsAchievementFeed)** *Displays a feed of achievements from your friends in desktop mode*  
 > - **[Friends Achievement Feed – Fullscreen Companion](https://playnite.link/addons.html#FriendsAchievementFeedFullscreenCompanion_9fc60469-d8db-4dec-b5c8-65b4b5a88123)** *Display the Friends Achievement Feed plugin in full-screen mode.*  
 
-> - **[Steam Friends Fullscreen](https://playnite.link/addons.html#SteamFriendsFullscreen_d8d67c7e-a797-45d7-ae44-3d53ddecc8d1)** *Display your Steam friends presence directly inside Fullscreen mode*  
+> - **[Steam Friends Fullscreen](https://playnite.link/addons.html#SteamFriendsFullscreen_d8d67c7e-a797-45d7-ae44-3d53ddecc8d1)** *Displays your Steam friends’ presence, lets you view their activity, and open the Steam chat window directly from Fullscreen mode.*
 > - **[CustomFadeAnim](https://playnite.link/addons.html#CustomFadeAnim_155b27bc-6c8c-47dc-ae41-e74568b2fe9f)** *Makes background image transitions smoother and more pleasant.*
 > - **[Screenshot Visualizer](https://playnite.link/addons.html#playnite-screenshotsvisualizer-plugin)** or **[Screenshot Utilities](https://playnite.link/addons.html#ScreenshotUtilities_485d682f-73e9-4d54-b16f-b8dd49e88f90)**  *Displays your screenshots and video captures* 
 
