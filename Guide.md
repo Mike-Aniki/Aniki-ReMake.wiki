@@ -100,8 +100,8 @@ These add-ons are optional but fully supported and integrated into the theme.
 > - **[Screenshot Visualizer](https://playnite.link/addons.html#playnite-screenshotsvisualizer-plugin)** *Displays your screenshots and video captures* 
 > - **[Screenshot Utilities](https://playnite.link/addons.html#ScreenshotUtilities_485d682f-73e9-4d54-b16f-b8dd49e88f90)** *Display screenshots from different stores for games*  
 
-> - **[UniPlaySong](https://playnite.link/addons.html#UniPlaySong.a1b2c3d4-e5f6-7890-abcd-ef1234567890)** *Provides a console-like music preview experience with full controller support, audio normalization, fade transitions, and per-game music management.* Recommended for background music.
-> - **[PlayniteSound Mod](https://playnite.link/addons.html#Playnite.Sounds.Mod.baf1744c-72f6-4bc1-92cc-474403b279fb)** *Plays audio files on events (game selected, launch, exit, etc.). While it also supports background music, UniPlaySong is recommended instead for that purpose.*
+> - **[UniPlaySong](https://playnite.link/addons.html#UniPlaySong.a1b2c3d4-e5f6-7890-abcd-ef1234567890)** *Provides a console-like music preview experience with full controller support, audio normalization, fade transitions, and per-game music management.* Recommended over Playnite Sound.
+
 
 > - **[BackgroundChanger](https://playnite.link/addons.html#playnite-backgroundchanger-plugin)** *Randomizes covers and wallpapers*  
 >   ⚠️ **Warning:** This plugin may cause some slowdowns during navigation, especially when using video backgrounds.
