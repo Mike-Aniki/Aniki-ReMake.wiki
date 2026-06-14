@@ -171,64 +171,105 @@ This will open the directory where all theme files are stored.
 **Note**: Every time the theme is updated, modified files are overwritten.
 Make sure to keep a backup of any custom changes you make.
 
-<p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/InstallationFolder.png?raw=true" alt="Installation Folder" width="40%" />
-</p>
-
 ---
 
 ### **Filter Icons / Source Icons / Platform Banners**
 
-The theme uses a **strict filename matching system** to display icons and banners.
+
+
+The theme uses a **strict filename matching system** to display filter icons, source icons, and platform banners.
 
 ### **How icon matching works**
 
-Icons and banners are displayed **only if the Playnite name matches the `.png` filename exactly**.
+Icons and banners are displayed only if the Playnite name matches the `.png` filename exactly.
 
 >- Case, spaces, and spelling must match
->- No fallback, no approximation
+>- The file must be a `.png`
+>- No approximation is used
 
 **Example (Filter Icon):**
 >- Filter preset name in Playnite: `My Games`
 >- Required icon file: `My Games.png`
 
-_If the names don’t match → **no icon appears**._
+_If the names don’t match, the theme will not be able to use that icon._
 
-### **Where to find icon names**
+---
+
+### **Custom Filter and Source Icons**
+
+Aniki Helper now allows you to use your own external folders for custom **Filter Icons** and **Source Icons**.
+
+This is the recommended method if you want to customize icons, because your files will not be overwritten when the theme is updated.
+
+To set custom icon folders:
+
+>- Open Playnite in **Desktop Mode**
+>- Go to **Add-ons → Extension settings → Generic → Aniki Helper**
+>- Open the **General** tab
+>- In the **Custom icons** section, choose:
+>   - **Filter icons folder**
+>   - **Source icons folder**
+>- Click **Save**
+
+<p align="Left">
+  <a href="https://raw.githubusercontent.com/Mike-Aniki/Aniki-ReMake/refs/heads/main/Images/AnikiHelperCustomIcons.png">
+    <img src="https://raw.githubusercontent.com/Mike-Aniki/Aniki-ReMake/refs/heads/main/Images/AnikiHelperCustomIcons.png" alt="Aniki Helper custom icons settings" width="20%" />
+  </a>
+</p>
+
+---
+
+### **Icon priority system**
+
+The theme uses the following priority order:
+
+1. **Custom user icon** from the folder selected in Aniki Helper
+2. **Default icon** included in the theme
+3. **Plain text** if no matching icon is found
+
+This means you can override only the icons you want.  
+For example, if you add a custom `Steam.png` in your custom Source icons folder, the theme will use your custom Steam icon instead of the default one included with Aniki ReMake.
+
+If no custom icon is found, the theme automatically falls back to the default theme icon.  
+If no default icon exists either, the theme displays the source or filter name as plain text.
+
+---
+
+### **Default icon folders**
+
+The default icons included with the theme are still available inside the theme folder.
 
 Filter Icons:
->- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder).
->- Folder: **Icons/Filter**.
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
+>- Folder: **Icons/Filter**
 >- Each `.png` filename corresponds to a filter preset name
-<p align="center">
-  <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Filter.png?raw=true" alt="Filter icons" width="40%" />
-</p>
 
 Source Icons:
->- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder).
->- Folder: **Icons/Source**.
->- Filenames match Playnite source names (Steam, Epic Games, etc.)
-<p align="center">
-  <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Sourcesetting.png?raw=true" alt="Source icons" width="40%" />
-</p>
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
+>- Folder: **Icons/Source**
+>- Filenames match Playnite source names, such as `Steam.png`, `Epic Games.png`, etc.
 
 Platform Banners:
->- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder).
+>- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
 >- Folder: **Icons/Banner**
 
-Note : _The banners for the platforms are based on the source and the platform configured for a game. The display priority is as follows: first, it looks for a .png file for the source name. If no .png is found, it will display the platform instead. The linking is done using only the first source/platform listed. In other words, if a game has multiple platforms, only the first one in the list will be taken into account._
+> **Note:** Platform banners are based on the source and platform configured for a game.  
+> The display priority is: source banner first, then platform banner if no source banner is found.  
+> Only the first source/platform listed for the game is used.
 
-### **How to replace or add your own icons**
+---
 
-Once the name is correct, adding or replacing icons is straightforward.
+### **How to add your own icons**
+
+To add your own custom icons:
 
 >- Create your icon as a `.png`
->- Name the file **exactly** like the filter, source, or platform
->- Place it in the corresponding folder:
->-    - Filter → `Icons/Filter`
->-    - Source → `Icons/Source`
->-    - Banner → `Icons/Banner`
->- Replace the existing file or add a new one
+>- Name it exactly like the filter preset or source name in Playnite
+>- Place it in the custom folder selected in Aniki Helper
+>- Save the Aniki Helper settings
+>- Restart Fullscreen mode if the icon does not update immediately
+
+Avoid editing the default icon folders inside the theme unless you know what you are doing, because these files can be overwritten when the theme is updated.
 
 ---
 
@@ -268,8 +309,6 @@ You can replace or disable the navigation sounds for a more personalized experie
 >- [Go to the theme folder](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#how-to-access-the-theme-folder)
 >- Open the folder: **Audio**.  
 >- Replace existing audio files by renaming your files to match, or delete them to remove the sounds entirely.
-
-For the full Aniki experience sound, make sure to install [the recommended sound pack for the Playnite Sound mod](https://github.com/Mike-Aniki/Aniki-ReMake/wiki/Guide#recommended-sound-pack-for-aniki-remake).
 
 ---
 
