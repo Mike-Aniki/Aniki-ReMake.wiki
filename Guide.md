@@ -152,7 +152,9 @@ To customize the theme:
 From there, you can change the theme color, avatar, username, layout options, visual effects, menu behavior, and other supported settings without manually editing theme files.
 
 <p align="center">
-	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/ThemeOption01.png?raw=true" alt="Theme Options settings" width="40%" />
+  <a href="https://raw.githubusercontent.com/Mike-Aniki/Aniki-ReMake/refs/heads/main/Images/ThemeCustomization.png">
+    <img src="https://raw.githubusercontent.com/Mike-Aniki/Aniki-ReMake/refs/heads/main/Images/ThemeCustomization.png" alt="Theme Customization settings" width="40%" />
+  </a>
 </p>
 
 ---
