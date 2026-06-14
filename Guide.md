@@ -19,28 +19,45 @@
 
 ---
 
-<div align="center">
+**Important:** Aniki Helper is now the core plugin of Aniki ReMake.
 
-**Warning:** This guide has not yet been updated to fully match version 3.0.
+The theme relies on Aniki Helper for its settings, menus, integrations, dynamic colors, splash screens, overlay features, and many other systems.
 
-Some parts of the guide may no longer reflect the current way the theme works, but most of the information is still valid.
+To use the theme properly, you must keep both Playnite and Aniki Helper up to date.
+
+Minimum requirements:
+
+>- Playnite v10.52 or newer
+>- Latest available version of Aniki Helper
+>- Latest available version of Aniki ReMake
 
 [Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52) Version 1.4.1 is required to use the theme's new features.
+
+If Aniki Helper is stuck at version 1.3.0 and cannot update to a newer version, it usually means your Playnite installation is outdated.
+Update Playnite first, then update Aniki Helper.
+
+Without the latest version of Aniki Helper, some parts of the theme may not work correctly or may fail to load.
+
+
+---
+
+<div align="center">
+
+### Table of Contents
+
+| Section | Link |
+|---|---|
+| Installation & Setup | [Open](#installation--setup) |
+| Theme Configuration | [Open](#theme-configuration) |
+| Media Setup | [Open](#media-setup) |
+| Plugin Configurations | [Open](#plugin-configurations) |
+| Troubleshooting & FAQ | [Open](#troubleshooting--faq) |
+| Additional Resources | [Open](#additional-resources) |
+| Support | [Open](#support) |
 
 </div>
 
 ---
-
-### Table of Contents
-- [Installation & Setup](#installation--setup)
-- [Add-ons Required by the Theme](#add-ons-required--by-the-theme)
-- [Theme Configuration](#theme-configuration)
-- [Media Setup (Logos, Trailers, Wallpapers)](#media-setup)
-- [Plugin Configurations](#plugin-configurations)
-- [Troubleshooting & FAQ](#troubleshooting--faq)
-- [Additional Resources](#additional-resources)
-- [Support](#support)
-
 
 <div align="center">
 
@@ -83,7 +100,7 @@ Then:
 
 These add-ons are required for this theme.
 
-> - **[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52)** *Provides additional features and integrations for the theme*  
+> - **[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52)** *Required core plugin for Aniki ReMake. It manages theme settings, menus, integrations, dynamic colors, splash screens, overlay features, and other advanced systems. Playnite v10.52 or newer is required to install the latest versions of Aniki Helper.*  
 > - **[ExtraMetadataLoader](https://playnite.link/addons.html#ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429)** *Displays game trailers, logos, backgrounds, and more*  
 > - **[ExtraMetadataLoader Fullscreen Helper](https://playnite.link/addons.html#Extra_Metadata_tools_2e0349ed-6da2-4095-9457-4c9fb544551e)** *Ensures full compatibility with ExtraMetadataLoader in fullscreen mode*
 
@@ -120,10 +137,22 @@ For best visual results with this theme:
 
 </div>
 
-### **Theme Options**
-To change aspects like the theme color, avatar, and username, you'll need the Theme Options add-on. This allows for easy customization without manually editing theme files. Follow these steps to get started:
->- Install the **Theme Options** add-on.  
->- In Fullscreen mode, Navigate to Main menu > settings > **Theme Options** to access customization settings.
+### **Theme Customization**
+
+Aniki ReMake no longer uses the old Theme Options add-on.
+
+Theme settings are now managed directly through Aniki Helper, which is required for the theme to work properly. This allows the theme to handle colors, layout options, menu behavior, integrations, and other features from one unified system.
+
+To customize the theme:
+
+>- Make sure Aniki Helper is installed and up to date.
+>- Launch Playnite in Fullscreen mode.
+>- Open the Main Menu.
+>- Go to Settings.
+>- Open Theme Customization.
+
+From there, you can change the theme color, avatar, username, layout options, visual effects, menu behavior, and other supported settings without manually editing theme files.
+
 <p align="center">
 	<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/ThemeOption01.png?raw=true" alt="Theme Options settings" width="40%" />
 </p>
@@ -692,19 +721,21 @@ If you experience lag or stuttering while using **ReMake**, please check the fol
 
 ---
 
-### Theme blocked on startup (ThemeOptions Required)
+### Theme blocked on startup (Aniki Helper Required)
 
-If you launch Playnite in fullscreen and a full-screen message appears saying the theme can’t start, it means the **Theme Options** add-on is not installed.
+If you launch Playnite in fullscreen and a full-screen message appears saying the theme can’t start, it means the Aniki Helper add-on is not installed, is outdated, or your Playnite version is too old.
 
-<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Themeoptionmissing.png?raw=true" alt="ThemeOptions Missing Message" width="40%" />	
+<img src="https://raw.githubusercontent.com/Mike-Aniki/Aniki-ReMake/refs/heads/main/Images/AnikiHelperMissing.png" alt="ThemeOptions Missing Message" width="40%" />	
 
 **How to fix**
->- Switch Playnite to **Desktop Mode**  
->- Go to **Add-ons → Browse → Generic**  
->- Search for **Theme Options** and click **Install**
->- Restart Playnite and relaunch the fullscreen mode
+>- Switch Playnite to Desktop Mode
+>- Make sure Playnite is updated to version 10.52 or newer
+>- Go to Add-ons → Browse → Generic
+>- Search for Aniki Helper and click Install
+>- Make sure you are using the required Aniki Helper version or newer
+>- Restart Playnite and relaunch Fullscreen mode
 
-_The theme cannot function without this plugin, as it provides configuration data for colors, layout, and display logic._
+_The theme cannot function without Aniki Helper, as it provides the theme settings, menu features, integrations, and display logic required by Aniki ReMake._
 
 ---
 
