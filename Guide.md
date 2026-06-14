@@ -27,11 +27,9 @@ To use the theme properly, you must keep both Playnite and Aniki Helper up to da
 
 Minimum requirements:
 
->- Playnite v10.52 or newer
->- Latest available version of Aniki Helper
->- Latest available version of Aniki ReMake
-
-[Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52) Version 1.4.1 is required to use the theme's new features.
+>- Latest available version of [Playnite](https://playnite.link/) (v10.52 or newer)
+>- Latest available version of [Aniki Helper](https://playnite.link/addons.html#AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52) (v1.4.1 or newer) 
+>- Latest available version of [Aniki ReMake](https://playnite.link/addons.html#Aniki_ReMake_bb8728bd-ac83-4324-88b1-ee5c586527d1)
 
 If Aniki Helper is stuck at version 1.3.0 and cannot update to a newer version, it usually means your Playnite installation is outdated.
 Update Playnite first, then update Aniki Helper.
