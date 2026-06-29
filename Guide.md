@@ -794,6 +794,8 @@ The theme only supports **Playnite’s built-in aspect ratio presets** in deskto
 
 Custom or manually set ratios are **not supported** and may cause display issues.
 
+To change the cover ratio, switch to Desktop mode, open Playnite settings (F4), then go to the “Grid View” section and select one of the available cover presets :
+
 <img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/RatioCover.png?raw=true" alt="RatioCover" width="60%" />	
 
 ---
