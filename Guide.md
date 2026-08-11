@@ -20,6 +20,9 @@ From first setup to advanced features, the guide is designed to be easy to follo
 
 <div align="center">
 
-[Aniki ReMake Story](https://mike-aniki.github.io/Aniki-ReMake/) · [Main Repository](https://github.com/Mike-Aniki/Aniki-ReMake) · [Latest Release](https://github.com/Mike-Aniki/Aniki-ReMake/releases/latest)
+[Wiki Home](Home) · [Aniki ReMake Story](https://mike-aniki.github.io/Aniki-ReMake/) · [Main Repository](https://github.com/Mike-Aniki/Aniki-ReMake) · [Latest Release](https://github.com/Mike-Aniki/Aniki-ReMake/releases/latest)
+
+<img src="https://github.com/Mike-Aniki/Aniki-ReMake/blob/main/Images/Banner.png?raw=true" alt="Mike Aniki" width="100%">
 
 </div>
+
